@@ -1,0 +1,15 @@
+my_dict={}
+my_dict={1:'Mango',2:'ball'}
+my_dict={'name':'Jeline',1:[2,4,6,8]}
+my_dict={'name':'Jeline','age':16}
+print(my_dict['name'])
+print(my_dict.get('age'))
+my_dict['age']=15
+print(my_dict)
+my_dict['address']='mala'
+print(my_dict)
+my_dict.pop('age')
+print('my_dict')
+print("Adderss:",my_dict.get('address'))
+my_dict.clear()
+print(my_dict)
